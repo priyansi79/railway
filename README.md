@@ -36,6 +36,9 @@ Railway stations and track blocks are shared resources where overlapping schedul
 
 ### Compile and Execute
 Clone or navigate to the project directory, then run:
+## Sample Output
+
+![Sample CLI output showing conflict detection and rescheduling](sampleoutput.jpeg)
 
 ```bash
 javac RailwayScheduler.java && java RailwayScheduler
